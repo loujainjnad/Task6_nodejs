@@ -1,0 +1,21 @@
+{
+  "name": "express-product-management",
+  "version": "1.0.0",
+  "description": "Express.js Product Management Server with CRUD operations",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "keywords": ["express", "nodejs", "crud", "api", "products"],
+  "author": "loujain",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "morgan": "^1.10.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
